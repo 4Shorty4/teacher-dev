@@ -8,6 +8,7 @@ Private, inoffizielle Übersicht der kostenlosen Unterrichts-Apps von [teacher.d
 - `daten/neu.json` von der täglichen Prüfung gefundene neue Einträge
 - `daten/ergaenzt.json` Beschreibung und Lehrplan zu neuen Einträgen, überschreibt gleiche `id`
 - `daten/lehrplan.json` Lehrplanthemen mit Stichwörtern, Regeln in `ZUORDNUNG.md`
+- `werkzeug/daten-pruefen.mjs` prüft alle Angaben vor dem Hochladen
 - `werkzeug/pruefen.mjs` tägliche Prüfung (GitHub Action): neue Apps suchen, Links testen, Bildschirmfotos
 
 Sterne, Notizen und Mappen bleiben auf dem eigenen Gerät und landen nie hier.
