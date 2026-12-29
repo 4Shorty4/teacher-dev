@@ -1,1 +1,923 @@
-{}
+{
+ "geometric-solids": {
+  "ziel": "https://geometricsolids.org",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "algebra-tiles": {
+  "ziel": "https://algebratiles.org",
+  "sprache": "en",
+  "cookies": [
+   "__vdpl@algebratiles.org Sitzung",
+   "__vdpl@algebratiles.org Sitzung"
+  ],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "fraction-fun": {
+  "ziel": "https://fractionfun.org",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "place-value-blocks": {
+  "ziel": "https://placevalueblocks.com",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "rounding-rodeo": {
+  "ziel": "https://roundingrodeo.com",
+  "sprache": "en",
+  "cookies": [
+   "__vdpl@roundingrodeo.com Sitzung",
+   "__vdpl@roundingrodeo.com Sitzung"
+  ],
+  "fremd": [
+   "cloudflareinsights.com",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "number-disks": {
+  "ziel": "https://numberdisks.com",
+  "sprache": "en",
+  "cookies": [
+   "__vdpl@numberdisks.com Sitzung",
+   "__vdpl@numberdisks.com Sitzung"
+  ],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "rounding-with-number-lines": {
+  "ziel": "https://lines.teacher.dev/",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "math-facts": {
+  "ziel": "https://mathfacts.teacher.dev",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "cloudflareinsights.com",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "digit-drills": {
+  "ziel": "https://digitdrills.com",
+  "sprache": "en",
+  "cookies": [
+   "__vdpl@digitdrills.com Sitzung",
+   "__vdpl@digitdrills.com Sitzung"
+  ],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "graphing-lines": {
+  "ziel": "https://graphinglines.com",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "fact-friends": {
+  "ziel": "https://factfriends.com/",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "cloudflareinsights.com",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "symmetry-practice": {
+  "ziel": "https://symmetrypractice.com",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "clock-literacy": {
+  "ziel": "https://clockliteracy.com",
+  "sprache": "en",
+  "cookies": [
+   "__vdpl@www.clockliteracy.com Sitzung",
+   "__vdpl@www.clockliteracy.com Sitzung"
+  ],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "live-thermometer": {
+  "ziel": "https://livethermometer.com",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "calculation-cafe": {
+  "ziel": "https://calculationcafe.com",
+  "sprache": "de-DE",
+  "cookies": [
+   "__vdpl@calculationcafe.com Sitzung",
+   "__vdpl@calculationcafe.com Sitzung"
+  ],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "count-the-change": {
+  "ziel": "https://countthechange.com",
+  "sprache": "de-DE",
+  "cookies": [
+   "__vdpl@countthechange.com Sitzung",
+   "__vdpl@countthechange.com Sitzung"
+  ],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "class-grocery": {
+  "ziel": "https://classgrocery.com",
+  "sprache": "de-DE",
+  "cookies": [],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "school-coffee-cart": {
+  "ziel": "https://schoolcoffeecart.com",
+  "sprache": "de-DE",
+  "cookies": [
+   "__vdpl@schoolcoffeecart.com Sitzung",
+   "__vdpl@schoolcoffeecart.com Sitzung"
+  ],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "math-figures": {
+  "ziel": "https://mathfigures.com",
+  "sprache": "en",
+  "cookies": [
+   "__vdpl@mathfigures.com Sitzung",
+   "__vdpl@mathfigures.com Sitzung"
+  ],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "physics-figures": {
+  "ziel": "https://physicsfigures.com",
+  "sprache": "en",
+  "cookies": [
+   "__vdpl@physicsfigures.com Sitzung",
+   "__vdpl@physicsfigures.com Sitzung"
+  ],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "balancing-chemistry": {
+  "ziel": "https://balancingchemistry.com",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "chemistry-figures": {
+  "ziel": "https://chemistryfigures.com",
+  "sprache": "en",
+  "cookies": [
+   "__vdpl@chemistryfigures.com Sitzung",
+   "__vdpl@chemistryfigures.com Sitzung"
+  ],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "biology-figures": {
+  "ziel": "https://biologyfigures.com",
+  "sprache": "en",
+  "cookies": [
+   "__vdpl@biologyfigures.com Sitzung",
+   "__vdpl@biologyfigures.com Sitzung"
+  ],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "earth-science-figures": {
+  "ziel": "https://earthsciencefigures.com",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "tiny-sims": {
+  "ziel": "https://tinysims.com",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "cs-figures": {
+  "ziel": "https://computersciencefigures.com",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "stream-simulator": {
+  "ziel": "https://streamsimulator.com",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "forensic-simulator": {
+  "ziel": "https://forensicsimulator.com",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "cloudflareinsights.com",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "morphology-mash": {
+  "ziel": "https://morphologymash.com",
+  "sprache": "en",
+  "cookies": [
+   "__vdpl@morphologymash.com Sitzung",
+   "__vdpl@morphologymash.com Sitzung"
+  ],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "vocab-sleuth": {
+  "ziel": "https://vocabsleuth.com",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "phonics-tiles": {
+  "ziel": "https://phonicstiles.com",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "phonics-dice": {
+  "ziel": "https://phonicsdice.com",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "spell-along": {
+  "ziel": "https://spellalong.org",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "growing-reader": {
+  "ziel": "https://growingreader.com",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "cdn.jsdelivr.net",
+   "cloudflareinsights.com",
+   "huggingface.co",
+   "static.cloudflareinsights.com",
+   "us.aws.cdn.hf.co"
+  ],
+  "stand": "2026-12-29"
+ },
+ "group-readers": {
+  "ziel": "https://groupreaders.com",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "cloudflareinsights.com",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "passage-proof": {
+  "ziel": "https://passageproof.com",
+  "sprache": "en",
+  "cookies": [
+   "__vdpl@passageproof.com Sitzung",
+   "__vdpl@passageproof.com Sitzung"
+  ],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "pick-the-page": {
+  "ziel": "https://pickthepage.com",
+  "sprache": "en",
+  "cookies": [
+   "__vdpl@pickthepage.com Sitzung",
+   "__vdpl@pickthepage.com Sitzung"
+  ],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "citation-puzzle": {
+  "ziel": "https://citationpuzzle.com",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "language-puzzles": {
+  "ziel": "https://languagepuzzles.com",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "type-along": {
+  "ziel": "https://typealong.org",
+  "sprache": "en",
+  "cookies": [
+   "__vdpl@www.typealong.org Sitzung",
+   "__vdpl@www.typealong.org Sitzung"
+  ],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "timeline-builder": {
+  "ziel": "https://timelinebuilder.org",
+  "sprache": "en",
+  "cookies": [
+   "__vdpl@timelinebuilder.org Sitzung",
+   "__vdpl@timelinebuilder.org Sitzung"
+  ],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "map-the-date": {
+  "ziel": "https://mapthedate.com",
+  "sprache": "en",
+  "cookies": [
+   "__vdpl@mapthedate.com Sitzung",
+   "__vdpl@mapthedate.com Sitzung"
+  ],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "econ-figures": {
+  "ziel": "https://econfigures.com",
+  "sprache": "en",
+  "cookies": [
+   "__vdpl@econfigures.com Sitzung",
+   "__vdpl@econfigures.com Sitzung"
+  ],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "driving-diagrams": {
+  "ziel": "https://drivingdiagrams.com",
+  "sprache": "en",
+  "cookies": [
+   "__vdpl@drivingdiagrams.com Sitzung",
+   "__vdpl@drivingdiagrams.com Sitzung"
+  ],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "paperwork-practice": {
+  "ziel": "https://paperworkpractice.com",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "label-your-lunch": {
+  "ziel": "https://labelyourlunch.com",
+  "sprache": "en",
+  "cookies": [
+   "__vdpl@www.labelyourlunch.com Sitzung",
+   "__vdpl@www.labelyourlunch.com Sitzung"
+  ],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "shift-simulator": {
+  "ziel": "https://shiftsimulator.com",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "clef-coach": {
+  "ziel": "https://clefcoach.com",
+  "sprache": "en",
+  "cookies": [
+   "__vdpl@www.clefcoach.com Sitzung",
+   "__vdpl@www.clefcoach.com Sitzung"
+  ],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "form-shading": {
+  "ziel": "https://formshading.com",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "perspective-draw": {
+  "ziel": "https://perspectivedraw.com",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [],
+  "stand": "2026-12-29"
+ },
+ "first-then": {
+  "ziel": "https://firstthen.org",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "choice-board": {
+  "ziel": "https://choiceboard.org",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "visual-timetable": {
+  "ziel": "https://visualtimetable.org",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "token-board": {
+  "ziel": "https://tokenboard.org",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "social-narratives": {
+  "ziel": "https://socialnarratives.org",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "picture-practice": {
+  "ziel": "https://picturepractice.com/",
+  "sprache": "en-US",
+  "cookies": [],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "everyday-sound-lab": {
+  "ziel": "https://everydaysoundlab.com/",
+  "sprache": "",
+  "cookies": [],
+  "fremd": [
+   "cloudflareinsights.com",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "speech-flashcards": {
+  "ziel": "https://speechflashcards.com/",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "iep-behavior-tracker": {
+  "ziel": "https://classnotes.teacher.dev/",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "special-ed-scheduler": {
+  "ziel": "https://specialedscheduler.com/",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "test-parrot": {
+  "ziel": "https://testparrot.com",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "accounts.google.com",
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "fun-worksheets": {
+  "ziel": "https://funworksheets.org",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "print-flashcards": {
+  "ziel": "https://printflashcards.org/",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "cell-grader": {
+  "ziel": "https://cellgrader.com",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "class-gauntlet": {
+  "ziel": "https://classgauntlet.com",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "connect-the-cards": {
+  "ziel": "https://connectthecards.com/",
+  "sprache": "en",
+  "cookies": [
+   "__vdpl@connectthecards.com Sitzung",
+   "__vdpl@connectthecards.com Sitzung"
+  ],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "unlock-the-lesson": {
+  "ziel": "https://unlockthelesson.com/",
+  "sprache": "en",
+  "cookies": [
+   "__vdpl@unlockthelesson.com Sitzung",
+   "__vdpl@unlockthelesson.com Sitzung"
+  ],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "poll-the-class": {
+  "ziel": "https://polltheclass.com",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "class-cork": {
+  "ziel": "https://classcork.com/",
+  "sprache": "en",
+  "cookies": [
+   "__vdpl@classcork.com Sitzung",
+   "__vdpl@classcork.com Sitzung"
+  ],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "timer-toolbox": {
+  "ziel": "https://timertoolbox.com",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "on-task-otter": {
+  "ziel": "https://ontaskotter.com/",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "cloudflareinsights.com",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "shy-safari": {
+  "ziel": "https://shysafari.com/",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "happy-hallways": {
+  "ziel": "https://happyhallways.com/",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "cloudflareinsights.com",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "tap-and-tally": {
+  "ziel": "https://tapandtally.com/",
+  "sprache": "en",
+  "cookies": [
+   "__vdpl@tapandtally.com Sitzung",
+   "__vdpl@tapandtally.com Sitzung"
+  ],
+  "fremd": [
+   "cloudflareinsights.com",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "participation-tracker": {
+  "ziel": "https://participation.teacher.dev/",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "accounts.google.com",
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "classroom-jobs": {
+  "ziel": "https://classroomjobs.org/",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "cf-structure-editor": {
+  "ziel": "https://chemistryfigures.com/structure-editor",
+  "sprache": "en",
+  "cookies": [
+   "__vdpl@chemistryfigures.com Sitzung",
+   "__vdpl@chemistryfigures.com Sitzung"
+  ],
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "ts-plant-competition": {
+  "ziel": "https://tinysims.com/plant-competition",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "ts-food-web": {
+  "ziel": "https://tinysims.com/food-web",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "ts-disease-spread": {
+  "ziel": "https://tinysims.com/disease-spread",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "ts-population": {
+  "ziel": "https://tinysims.com/population",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "ts-carbon-cycle": {
+  "ziel": "https://tinysims.com/carbon-cycle",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "ts-photosynthesis": {
+  "ziel": "https://tinysims.com/photosynthesis",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "ts-natural-selection": {
+  "ziel": "https://tinysims.com/natural-selection",
+  "sprache": "en",
+  "cookies": [],
+  "fremd": [
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ }
+}
