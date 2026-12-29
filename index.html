@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>teacher.dev Übersicht</title>
+<meta name="description" content="Unterrichts-Apps und Grafikgeneratoren von teacher.dev, geprüft am Lehrplan Rheinland-Pfalz. Private, inoffizielle Übersicht.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#8fc1ff">
+<meta name="apple-mobile-web-app-title" content="Unterrichts-Apps">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<header class="band"><div class="in">
+<h1>teacher.dev Übersicht</h1>
+<p>Kostenlose Unterrichts-Apps und Grafikgeneratoren, geprüft am Lehrplan Rheinland-Pfalz. Klasse und Thema wählen, passende Links bekommen.</p>
+<p id="stand"></p>
+<fieldset><legend>Fach</legend><div class="seg" id="fach"></div></fieldset>
+<fieldset><legend>Klasse</legend><div class="seg" id="klasse"><button data-v="">Alle</button><button data-v="5">5/6</button><button data-v="7">7/8</button><button data-v="9">9/10</button><button data-v="11">11 bis 13</button></div></fieldset>
+<div class="zwei"><label><span class="lab">Thema im Lehrplan</span><select id="lp"></select></label>
+<label><span class="lab">Suche</span><input id="suche" type="search" placeholder="z. B. Brüche, Hebel, Winkel" autocomplete="off"></label></div>
+</div></header>
+<main class="band"><div class="in">
+<div class="einsatz" id="einsatz" role="group" aria-label="Einsatz"></div>
+<div id="zuletzt" hidden><span class="lab">Zuletzt benutzt</span><div></div></div>
+<div class="leiste">
+<label><span class="lab">Gruppieren nach</span><select id="gruppe"><option value="t">Thema</option><option value="e">Einsatz</option><option value="lp">Lehrplanthema</option><option value="kl">Klassenstufe</option><option value="f">Fach</option><option value="ph">Unterrichtsphase</option><option value="a">Vorbereitung</option><option value="g">Gerät</option><option value="z">Dauer</option><option value="nv">Niveau</option><option value="sp">Sprache</option><option value="dsn">Datenschutz</option><option value="m">Erscheinungsmonat</option></select></label>
+<label><span class="lab">Mappe</span><select id="mappe"></select></label>
+<button id="merk" aria-pressed="false">Merkliste</button>
+<button id="mf" aria-expanded="false" aria-controls="mehrfilter">Weitere Filter</button>
+<button id="zufall">Überrasch mich</button>
+<button id="kopie">Liste kopieren</button>
+<button id="druck">Drucken</button>
+<button id="reset" hidden>Zurücksetzen</button>
+</div>
+<div id="mehrfilter" hidden></div>
+<p id="treffer" role="status"></p><p id="hinweis"></p>
+<div id="liste" class="warte"><section><div class="raster"><div></div><div></div><div></div><div></div></div></section></div>
+</div></main>
+<dialog id="dlg" aria-labelledby="dn"></dialog>
+<dialog id="board" aria-label="Board-Modus"></dialog>
+<footer class="band"><div class="in">
+<div id="sichern"><button id="raus">Sterne, Notizen und Mappen sichern</button><button id="rein">Sicherung laden</button><input type="file" id="datei" accept=".json,application/json" hidden><span id="smeld" role="status"></span></div>
+<p>Sterne, Notizen, Mappen und „Zuletzt benutzt“ liegen nur auf diesem Gerät. Bitte keine Schülernamen in die Notizen schreiben.</p>
+<p>Private, inoffizielle Übersicht, nicht von teacher.dev. Quellen: <a href="https://www.teacher.dev/apps" target="_blank" rel="noopener">App-Galerie</a>, <a href="https://www.teacher.dev/daily" target="_blank" rel="noopener">Tagesübersicht</a>, <a href="https://www.instagram.com/teacherdotdev/" target="_blank" rel="noopener">Instagram</a>. Die Beispielbilder der Grafikgeneratoren stammen von dort und sind gemeinfrei (CC0). Wo es noch kein echtes Bild gibt, steht eine Zeichnung.</p>
+<p>Lehrplan: <a href="https://static.bildung-rp.de/lehrplaene/mathematik/Mathematik_RahmenLP_SekI.pdf" target="_blank" rel="noopener">Mathematik Sek I</a>, <a href="https://static.bildung-rp.de/lehrplaene/naturwissenschaften/Biologie_Physik_Chemie_LP_SekI_neu.pdf" target="_blank" rel="noopener">Biologie, Physik, Chemie Sek I</a>, <a href="https://static.bildung-rp.de/lehrplaene/naturwissenschaften/NaWi_RahmenLP_OS.pdf" target="_blank" rel="noopener">Naturwissenschaften 5/6</a>, <a href="https://static.bildung-rp.de/lehrplaene/naturwissenschaften/Physik_LP_SekII.pdf" target="_blank" rel="noopener">Physik Sek II</a>, <a href="https://static.bildung-rp.de/lehrplaene/naturwissenschaften/Biologie_LP_SekII.pdf" target="_blank" rel="noopener">Biologie Sek II</a>. In den Details steht bei jedem Eintrag, ob das Thema so im Lehrplan steht oder nur sinngemäß passt. Mathe und Chemie der Oberstufe sind nur nach Thema sortiert.</p>
+<p>Dauer, Vorbereitung und Niveau sind Einschätzungen, keine Angaben der Anbieter. Der Datenschutzpunkt fasst die Datenschutzseite der App zusammen und ersetzt keine rechtliche Prüfung.</p>
+</div></footer>
+<div id="papier"></div>
+<script src="qr.js"></script><script src="zeichnungen.js"></script><script src="app.js"></script>
+</body></html>

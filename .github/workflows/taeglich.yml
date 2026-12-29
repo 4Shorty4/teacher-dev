@@ -1,0 +1,30 @@
+name: Tägliche Prüfung
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: pruefung
+jobs:
+  pruefen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-save --no-package-lock playwright-core@1.49.1 sharp@0.33.5
+      - run: node werkzeug/pruefen.mjs
+      - name: Ergebnis speichern
+        if: always()
+        run: |
+          git config user.name "teacher-dev Prüfung"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add daten bilder
+          git diff --cached --quiet && exit 0
+          git commit -m "Tägliche Prüfung $(TZ=Europe/Berlin date +%d.%m.%Y)"
+          git pull --rebase --autostash
+          git push
