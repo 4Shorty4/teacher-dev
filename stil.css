@@ -17,7 +17,7 @@ button,.kn{font:500 15px/1.2 Lexend,sans-serif;cursor:pointer;min-height:44px;pa
 header button{border-color:var(--t);background:#fff;color:var(--t)}header button[aria-pressed=true]{background:var(--t);color:#fff}
 main button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 select,input:not([type=file]),textarea{font-size:16px;width:100%;min-height:44px;border:2px solid var(--linie);border-radius:8px;background:var(--bg);color:var(--ink);padding:8px 12px}textarea{font-family:inherit;line-height:1.45;resize:vertical}
-header select,header input{border-color:var(--t);background:#fff;color:var(--t);color-scheme:light}input::placeholder{color:#5c5f66;opacity:1}
+header select,header input:not([type=file]){border-color:var(--t);background:#fff;color:var(--t);color-scheme:light}input::placeholder{color:#5c5f66;opacity:1}
 :focus-visible{outline:3px solid #d9341b;outline-offset:2px}
 .zwei{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
 .einsatz{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:20px}.einsatz button{text-align:left;padding:12px 14px;line-height:1.25;display:flex;flex-direction:column;justify-content:space-between;gap:4px}.zahl{font-size:26px;font-weight:700;line-height:1}
