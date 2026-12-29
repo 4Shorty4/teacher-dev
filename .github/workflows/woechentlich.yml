@@ -1,7 +1,8 @@
-name: Tägliche Prüfung
+name: Wöchentliche Prüfung
 on:
   schedule:
-    - cron: '17 3 * * *'
+    # Sonntags 15:17 Uhr UTC, also 16:17 Uhr (Sommerzeit 17:17 Uhr)
+    - cron: '17 15 * * 0'
   workflow_dispatch:
 permissions:
   contents: write
@@ -25,6 +26,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add daten bilder
           git diff --cached --quiet && exit 0
-          git commit -m "Tägliche Prüfung $(TZ=Europe/Berlin date +%d.%m.%Y)"
+          git commit -m "Wöchentliche Prüfung $(TZ=Europe/Berlin date +%d.%m.%Y)"
           git pull --rebase --autostash
           git push

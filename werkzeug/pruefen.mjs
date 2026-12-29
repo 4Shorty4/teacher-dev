@@ -1,4 +1,4 @@
-// Tägliche Prüfung: sucht neue Apps bei teacher.dev, testet alle Links und macht fehlende Bildschirmfotos.
+// Wöchentliche Prüfung: sucht neue Apps bei teacher.dev, testet alle Links und macht fehlende Bildschirmfotos.
 // Neue Einträge kommen mit "roh": true in daten/neu.json. Beschreibung und Lehrplan ergänzt danach daten/ergaenzt.json.
 import fs from 'node:fs';
 const D='daten/',lies=(f,d)=>{try{return JSON.parse(fs.readFileSync(D+f,'utf8'))}catch{return d}};
@@ -39,10 +39,10 @@ async function suchen(){
  }catch(e){fehler.push(h+': '+e.message)}
  return{dazu,fehler,kern}}
 async function links(){const alle=new Map();[...katalog,...neu].forEach(a=>alle.set(a.id,a));erg.forEach(a=>alle.set(a.id,{...alle.get(a.id),...a}));const l=[...alle.values()].filter(a=>a.u&&!a.weg);let i=0,kaputt=0;
- const einer=async()=>{while(i<l.length){const a=l[i++];let ok=false;for(let v=0;v<2&&!ok;v++){try{const r=await hol(a.u,20000);ok=r.ok||[401,403,405,429].includes(r.status)}catch{}if(!ok)await new Promise(r=>setTimeout(r,1500))}if(ok)delete pruef[a.id];else{pruef[a.id]=(pruef[a.id]||0)+1;kaputt++;console.log('nicht erreichbar:',a.id,a.u)}}};
+ const einer=async()=>{while(i<l.length){const a=l[i++];let ok=false;for(let v=0;v<3&&!ok;v++){try{const r=await hol(a.u,20000);ok=r.ok||[401,403,405,429].includes(r.status)}catch{}if(!ok&&v<2)await new Promise(r=>setTimeout(r,v?60000:3000))}if(ok)delete pruef[a.id];else{pruef[a.id]=(pruef[a.id]||0)+1;kaputt++;console.log('nicht erreichbar:',a.id,a.u)}}};
  await Promise.all(Array.from({length:6},einer));
  if(kaputt>l.length*.4){console.log('Zu viele Fehler, vermutlich Netzproblem: Ergebnis verworfen');return l}
- schreib('pruefung.json',pruef);schreib('links.json',Object.fromEntries(Object.entries(pruef).filter(([,n])=>n>=2).map(([k])=>[k,1])));console.log(l.length,'Links geprüft,',kaputt,'gestört');return l}
+ schreib('pruefung.json',pruef);schreib('links.json',Object.fromEntries(Object.entries(pruef).filter(([,n])=>n>=1).map(([k])=>[k,1])));console.log(l.length,'Links geprüft,',kaputt,'gestört');return l}
 // Öffnet jede App einmal wie ein deutscher Browser: Foto, Sprache, Cookies und fremde Server festhalten
 async function fotos(l){const messen=a=>!/^(mf|pf|cf|bf|ef|if|wf)-/.test(a.id);const o=l.filter(a=>!pruef[a.id]&&(!a.img&&!bilder[a.id]||messen(a)&&!technik[a.id])).slice(0,+process.env.FOTOS||120);if(!o.length)return;const{chromium}=await import('playwright-core'),sharp=(await import('sharp')).default;const b=await chromium.launch({channel:'chrome'});let i=0;
  const einer=async()=>{while(i<o.length){const a=o[i++];const c=await b.newContext({viewport:{width:1280,height:853},locale:'de-DE'});const p=await c.newPage();
