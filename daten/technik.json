@@ -1,1 +1,759 @@
-{}
+{
+ "mf-transformations": {
+  "ziel": "https://mathfigures.com/transformations",
+  "cookies": 2,
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "mf-composite-shape": {
+  "ziel": "https://mathfigures.com/composite-shape",
+  "cookies": 2,
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "mf-angles": {
+  "ziel": "https://mathfigures.com/angles",
+  "cookies": 2,
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "mf-parallel-lines": {
+  "ziel": "https://mathfigures.com/parallel-lines",
+  "cookies": 2,
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "mf-composite-3d-shape": {
+  "ziel": "https://mathfigures.com/composite-3d-shape",
+  "cookies": 2,
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "mf-network-diagram": {
+  "ziel": "https://mathfigures.com/network-diagram",
+  "cookies": 2,
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "algebra-tiles": {
+  "ziel": "https://algebratiles.org",
+  "cookies": 2,
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "geometric-solids": {
+  "ziel": "https://geometricsolids.org",
+  "cookies": 0,
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "fraction-fun": {
+  "ziel": "https://fractionfun.org",
+  "cookies": 0,
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "place-value-blocks": {
+  "ziel": "https://placevalueblocks.com",
+  "cookies": 0,
+  "fremd": [
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "number-disks": {
+  "ziel": "https://numberdisks.com",
+  "cookies": 2,
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "rounding-rodeo": {
+  "ziel": "https://roundingrodeo.com",
+  "cookies": 2,
+  "fremd": [
+   "cloudflareinsights.com",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "rounding-with-number-lines": {
+  "ziel": "https://lines.teacher.dev/",
+  "cookies": 0,
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "math-facts": {
+  "ziel": "https://mathfacts.teacher.dev",
+  "cookies": 0,
+  "fremd": [
+   "cloudflareinsights.com",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "digit-drills": {
+  "ziel": "https://digitdrills.com",
+  "cookies": 2,
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "fact-friends": {
+  "ziel": "https://factfriends.com/",
+  "cookies": 0,
+  "fremd": [
+   "cloudflareinsights.com",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "graphing-lines": {
+  "ziel": "https://graphinglines.com",
+  "cookies": 0,
+  "fremd": [
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "symmetry-practice": {
+  "ziel": "https://symmetrypractice.com",
+  "cookies": 0,
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "clock-literacy": {
+  "ziel": "https://clockliteracy.com",
+  "cookies": 2,
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "live-thermometer": {
+  "ziel": "https://livethermometer.com",
+  "cookies": 0,
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "calculation-cafe": {
+  "ziel": "https://calculationcafe.com",
+  "cookies": 2,
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "class-grocery": {
+  "ziel": "https://classgrocery.com",
+  "cookies": 0,
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "count-the-change": {
+  "ziel": "https://countthechange.com",
+  "cookies": 2,
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "school-coffee-cart": {
+  "ziel": "https://schoolcoffeecart.com/",
+  "cookies": 3,
+  "fremd": [
+   "challenges.cloudflare.com",
+   "cloudflareinsights.com",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "graph.instagram.com",
+   "instagram.com",
+   "schoolcoffeecart.com",
+   "scontent-dfw5-1.cdninstagram.com",
+   "scontent-dfw5-3.cdninstagram.com",
+   "scontent-dfw6-2.cdninstagram.com",
+   "static.cdninstagram.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "math-figures": {
+  "ziel": "https://mathfigures.com",
+  "cookies": 2,
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "physics-figures": {
+  "ziel": "https://physicsfigures.com",
+  "cookies": 2,
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "balancing-chemistry": {
+  "ziel": "https://balancingchemistry.com",
+  "cookies": 0,
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "chemistry-figures": {
+  "ziel": "https://chemistryfigures.com",
+  "cookies": 2,
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "biology-figures": {
+  "ziel": "https://biologyfigures.com",
+  "cookies": 2,
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "earth-science-figures": {
+  "ziel": "https://earthsciencefigures.com",
+  "cookies": 0,
+  "fremd": [
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "cs-figures": {
+  "ziel": "https://computersciencefigures.com",
+  "cookies": 0,
+  "fremd": [
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "tiny-sims": {
+  "ziel": "https://tinysims.com",
+  "cookies": 0,
+  "fremd": [
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "stream-simulator": {
+  "ziel": "https://streamsimulator.com",
+  "cookies": 0,
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "forensic-simulator": {
+  "ziel": "https://forensicsimulator.com/",
+  "cookies": 1,
+  "fremd": [
+   "challenges.cloudflare.com",
+   "cloudflareinsights.com",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "forensicsimulator.com",
+   "graph.instagram.com",
+   "instagram.com",
+   "scontent-dfw5-1.cdninstagram.com",
+   "scontent-dfw5-3.cdninstagram.com",
+   "scontent-dfw6-2.cdninstagram.com",
+   "static.cdninstagram.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "morphology-mash": {
+  "ziel": "https://morphologymash.com/",
+  "cookies": 3,
+  "fremd": [
+   "challenges.cloudflare.com",
+   "cloudflareinsights.com",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "graph.instagram.com",
+   "instagram.com",
+   "morphologymash.com",
+   "scontent-dfw5-1.cdninstagram.com",
+   "scontent-dfw5-3.cdninstagram.com",
+   "scontent-dfw6-2.cdninstagram.com",
+   "static.cdninstagram.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "vocab-sleuth": {
+  "ziel": "https://vocabsleuth.com/",
+  "cookies": 1,
+  "fremd": [
+   "challenges.cloudflare.com",
+   "cloudflareinsights.com",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "graph.instagram.com",
+   "instagram.com",
+   "scontent-dfw5-1.cdninstagram.com",
+   "scontent-dfw5-3.cdninstagram.com",
+   "scontent-dfw6-2.cdninstagram.com",
+   "static.cdninstagram.com",
+   "static.cloudflareinsights.com",
+   "vocabsleuth.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "phonics-tiles": {
+  "ziel": "https://phonicstiles.com",
+  "cookies": 0,
+  "fremd": [
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "phonics-dice": {
+  "ziel": "https://phonicsdice.com",
+  "cookies": 0,
+  "fremd": [
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "spell-along": {
+  "ziel": "https://spellalong.org",
+  "cookies": 0,
+  "fremd": [
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "growing-reader": {
+  "ziel": "https://growingreader.com/",
+  "cookies": 1,
+  "fremd": [
+   "cdn.jsdelivr.net",
+   "challenges.cloudflare.com",
+   "cloudflareinsights.com",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "graph.instagram.com",
+   "growingreader.com",
+   "huggingface.co",
+   "instagram.com",
+   "scontent-dfw5-1.cdninstagram.com",
+   "scontent-dfw5-3.cdninstagram.com",
+   "scontent-dfw6-1.cdninstagram.com",
+   "scontent-dfw6-2.cdninstagram.com",
+   "static.cdninstagram.com",
+   "static.cloudflareinsights.com",
+   "us.aws.cdn.hf.co"
+  ],
+  "stand": "2026-12-29"
+ },
+ "group-readers": {
+  "ziel": "https://groupreaders.com/",
+  "cookies": 1,
+  "fremd": [
+   "challenges.cloudflare.com",
+   "cloudflareinsights.com",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "graph.instagram.com",
+   "groupreaders.com",
+   "instagram.com",
+   "scontent-dfw5-1.cdninstagram.com",
+   "scontent-dfw5-3.cdninstagram.com",
+   "scontent-dfw6-2.cdninstagram.com",
+   "static.cdninstagram.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "passage-proof": {
+  "ziel": "https://passageproof.com/",
+  "cookies": 3,
+  "fremd": [
+   "challenges.cloudflare.com",
+   "cloudflareinsights.com",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "graph.instagram.com",
+   "instagram.com",
+   "passageproof.com",
+   "scontent-dfw5-1.cdninstagram.com",
+   "scontent-dfw5-3.cdninstagram.com",
+   "scontent-dfw6-2.cdninstagram.com",
+   "static.cdninstagram.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "pick-the-page": {
+  "ziel": "https://pickthepage.com/",
+  "cookies": 3,
+  "fremd": [
+   "challenges.cloudflare.com",
+   "cloudflareinsights.com",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "graph.instagram.com",
+   "instagram.com",
+   "pickthepage.com",
+   "scontent-dfw5-1.cdninstagram.com",
+   "scontent-dfw5-3.cdninstagram.com",
+   "scontent-dfw6-1.cdninstagram.com",
+   "scontent-dfw6-2.cdninstagram.com",
+   "static.cdninstagram.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "citation-puzzle": {
+  "ziel": "https://citationpuzzle.com",
+  "cookies": 0,
+  "fremd": [
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "language-puzzles": {
+  "ziel": "https://languagepuzzles.com",
+  "cookies": 0,
+  "fremd": [
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "type-along": {
+  "ziel": "https://typealong.org",
+  "cookies": 2,
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "timeline-builder": {
+  "ziel": "https://timelinebuilder.org/",
+  "cookies": 3,
+  "fremd": [
+   "challenges.cloudflare.com",
+   "cloudflareinsights.com",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "graph.instagram.com",
+   "instagram.com",
+   "scontent-dfw5-1.cdninstagram.com",
+   "scontent-dfw5-3.cdninstagram.com",
+   "scontent-dfw6-1.cdninstagram.com",
+   "scontent-dfw6-2.cdninstagram.com",
+   "static.cdninstagram.com",
+   "static.cloudflareinsights.com",
+   "timelinebuilder.org"
+  ],
+  "stand": "2026-12-29"
+ },
+ "map-the-date": {
+  "ziel": "https://mapthedate.com/",
+  "cookies": 3,
+  "fremd": [
+   "challenges.cloudflare.com",
+   "cloudflareinsights.com",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "graph.instagram.com",
+   "instagram.com",
+   "mapthedate.com",
+   "scontent-dfw5-1.cdninstagram.com",
+   "scontent-dfw5-3.cdninstagram.com",
+   "scontent-dfw6-2.cdninstagram.com",
+   "static.cdninstagram.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "econ-figures": {
+  "ziel": "https://econfigures.com",
+  "cookies": 2,
+  "fremd": [
+   "cloudflareinsights.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "driving-diagrams": {
+  "ziel": "https://drivingdiagrams.com/",
+  "cookies": 3,
+  "fremd": [
+   "challenges.cloudflare.com",
+   "cloudflareinsights.com",
+   "drivingdiagrams.com",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "graph.instagram.com",
+   "instagram.com",
+   "scontent-dfw5-1.cdninstagram.com",
+   "scontent-dfw5-3.cdninstagram.com",
+   "scontent-dfw6-2.cdninstagram.com",
+   "static.cdninstagram.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "paperwork-practice": {
+  "ziel": "https://paperworkpractice.com/",
+  "cookies": 1,
+  "fremd": [
+   "challenges.cloudflare.com",
+   "cloudflareinsights.com",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "graph.instagram.com",
+   "instagram.com",
+   "paperworkpractice.com",
+   "scontent-dfw5-1.cdninstagram.com",
+   "scontent-dfw5-3.cdninstagram.com",
+   "scontent-dfw6-1.cdninstagram.com",
+   "scontent-dfw6-2.cdninstagram.com",
+   "static.cdninstagram.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "label-your-lunch": {
+  "ziel": "https://labelyourlunch.com/",
+  "cookies": 3,
+  "fremd": [
+   "challenges.cloudflare.com",
+   "cloudflareinsights.com",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "graph.instagram.com",
+   "instagram.com",
+   "labelyourlunch.com",
+   "scontent-dfw5-1.cdninstagram.com",
+   "scontent-dfw5-3.cdninstagram.com",
+   "scontent-dfw6-2.cdninstagram.com",
+   "static.cdninstagram.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "shift-simulator": {
+  "ziel": "https://shiftsimulator.com/",
+  "cookies": 1,
+  "fremd": [
+   "challenges.cloudflare.com",
+   "cloudflareinsights.com",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "graph.instagram.com",
+   "instagram.com",
+   "scontent-dfw5-1.cdninstagram.com",
+   "scontent-dfw5-3.cdninstagram.com",
+   "scontent-dfw6-1.cdninstagram.com",
+   "scontent-dfw6-2.cdninstagram.com",
+   "shiftsimulator.com",
+   "static.cdninstagram.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "clef-coach": {
+  "ziel": "https://clefcoach.com/",
+  "cookies": 3,
+  "fremd": [
+   "challenges.cloudflare.com",
+   "clefcoach.com",
+   "cloudflareinsights.com",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "graph.instagram.com",
+   "instagram.com",
+   "scontent-dfw5-1.cdninstagram.com",
+   "scontent-dfw5-3.cdninstagram.com",
+   "scontent-dfw6-1.cdninstagram.com",
+   "scontent-dfw6-2.cdninstagram.com",
+   "static.cdninstagram.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "form-shading": {
+  "ziel": "https://formshading.com/",
+  "cookies": 1,
+  "fremd": [
+   "challenges.cloudflare.com",
+   "cloudflareinsights.com",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "formshading.com",
+   "graph.instagram.com",
+   "instagram.com",
+   "scontent-dfw5-1.cdninstagram.com",
+   "scontent-dfw5-3.cdninstagram.com",
+   "scontent-dfw6-2.cdninstagram.com",
+   "static.cdninstagram.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "perspective-draw": {
+  "ziel": "https://perspectivedraw.com/",
+  "cookies": 1,
+  "fremd": [
+   "challenges.cloudflare.com",
+   "cloudflareinsights.com",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "graph.instagram.com",
+   "instagram.com",
+   "perspectivedraw.com",
+   "scontent-dfw5-1.cdninstagram.com",
+   "scontent-dfw5-3.cdninstagram.com",
+   "scontent-dfw6-1.cdninstagram.com",
+   "scontent-dfw6-2.cdninstagram.com",
+   "static.cdninstagram.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "first-then": {
+  "ziel": "https://firstthen.org/",
+  "cookies": 1,
+  "fremd": [
+   "challenges.cloudflare.com",
+   "cloudflareinsights.com",
+   "firstthen.org",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "graph.instagram.com",
+   "instagram.com",
+   "scontent-dfw5-1.cdninstagram.com",
+   "scontent-dfw5-3.cdninstagram.com",
+   "scontent-dfw6-2.cdninstagram.com",
+   "static.cdninstagram.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "choice-board": {
+  "ziel": "https://choiceboard.org/",
+  "cookies": 1,
+  "fremd": [
+   "challenges.cloudflare.com",
+   "choiceboard.org",
+   "cloudflareinsights.com",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "graph.instagram.com",
+   "instagram.com",
+   "scontent-dfw5-1.cdninstagram.com",
+   "scontent-dfw5-3.cdninstagram.com",
+   "scontent-dfw6-1.cdninstagram.com",
+   "scontent-dfw6-2.cdninstagram.com",
+   "static.cdninstagram.com",
+   "static.cloudflareinsights.com"
+  ],
+  "stand": "2026-12-29"
+ },
+ "visual-timetable": {
+  "ziel": "https://visualtimetable.org/",
+  "cookies": 1,
+  "fremd": [
+   "challenges.cloudflare.com",
+   "cloudflareinsights.com",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "graph.instagram.com",
+   "instagram.com",
+   "scontent-dfw5-1.cdninstagram.com",
+   "scontent-dfw5-3.cdninstagram.com",
+   "scontent-dfw6-2.cdninstagram.com",
+   "static.cdninstagram.com",
+   "static.cloudflareinsights.com",
+   "visualtimetable.org"
+  ],
+  "stand": "2026-12-29"
+ },
+ "token-board": {
+  "ziel": "https://tokenboard.org/",
+  "cookies": 1,
+  "fremd": [
+   "challenges.cloudflare.com",
+   "cloudflareinsights.com",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "graph.instagram.com",
+   "instagram.com",
+   "scontent-dfw5-1.cdninstagram.com",
+   "scontent-dfw5-3.cdninstagram.com",
+   "scontent-dfw6-2.cdninstagram.com",
+   "static.cdninstagram.com",
+   "static.cloudflareinsights.com",
+   "tokenboard.org"
+  ],
+  "stand": "2026-12-29"
+ }
+}
