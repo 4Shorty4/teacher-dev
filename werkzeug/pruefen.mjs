@@ -14,13 +14,15 @@ const meta=(h,n)=>klar((h.match(new RegExp(`<meta[^>]+(?:name|property)=["']${n}
 // Tagesübersicht: auf jeden Tageslink folgen die Links zur App
 export const tageLesen=h=>{const o=[];let akt=null;for(const a of anker(h,'https://www.teacher.dev/daily')){const m=a.u.match(/teacher\.dev\/daily\/(\d{4}-\d\d-\d\d)/);if(m){if(akt&&akt.tag==m[1]){if(a.t.length>akt.titel.length)akt.titel=a.t}else{akt={tag:m[1],titel:a.t,links:[]};o.push(akt)}}else if(akt&&(/teacher\.dev\/apps\/[\w-]+/.test(a.u)||!/teacher\.dev|instagram|tiktok|youtube|github|mailto:/.test(a.u)))akt.links.push(a.u)}return o.filter(x=>x.links.length)};
 const SEITEN=[['mathfigures.com','mf-',['Mathe']],['physicsfigures.com','pf-',['Physik']],['chemistryfigures.com','cf-',['Chemie']],['biologyfigures.com','bf-',['Biologie']],['earthsciencefigures.com','ef-',['Erdkunde']],['computersciencefigures.com','if-',['Informatik']],['econfigures.com','wf-',['Wirtschaft']],['tinysims.com','ts-',['Biologie']]];
+// Querverweise und Rubriken, die keine eigenen Einträge sind
+const IGNOR=new Set(['cf-length-reading','cf-nuclide-notation','pf-nuclide-notation','pf-half-life-graph','pf-temperature-reading','pf-coordinate-grid','mf-vector-diagram','ts-science','ts-social-studies']);
 const KEINE=/^(about|privacy|reuse|settings|terms|contact|support|llms|sitemap|robots|feedback|examples|linking|embed|index)/;
 const fachVon=s=>/math|algebra|geometr|fraction|equation|graph|multipl|divis|number|angle|decimal|percent/i.test(s)?['Mathe']:/physic|force|circuit|motion|wave|energy|optic/i.test(s)?['Physik']:/chem|molecul|atom|reaction/i.test(s)?['Chemie']:/biolog|cell|ecolog|animal|plant|genetic/i.test(s)?['Biologie']:/geograph|map|earth|weather|climate/i.test(s)?['Erdkunde']:/history|timeline|civic/i.test(s)?['Geschichte']:/spell|phonic|vocab|reading|writing|grammar|word/i.test(s)?['Englisch']:/music|instrument/i.test(s)?['Musik']:/\bart\b|draw|color/i.test(s)?['Kunst']:/autis|special ed|speech|iep|aac/i.test(s)?['Förderung']:['Alle Fächer'];
 const grafik={ph:'Material und Prüfen',g:'Folie oder Ausdruck',a:'Sofort einsetzbar',z:'Nur Vorbereitung',nv:'Alle Niveaus',e:'Grafik für Tests und Arbeitsblätter',sp:'Englisch, Beschriftung änderbar',k:'Keine Anmeldung nötig'};
 const inter={ph:'Üben',g:'Schülergeräte',a:'Kurz einrichten',z:'Übungsphase',nv:'Alle Niveaus',e:'Interaktiv für Schüler',sp:'Englisch',k:'Nicht angegeben'};
 async function suchen(){
  const alle=[...katalog,...neu,...erg],urls=new Set(alle.map(a=>norm(a.u))),ids=new Set(alle.map(a=>a.id)),namen=new Set(alle.map(a=>(a.n||'').toLowerCase().replace(/ \(gesamtseite\)/,'')));
- const dazu=[],fehler=[];const rein=(id,a)=>{if(ids.has(id)||urls.has(norm(a.u))||namen.has(a.n.toLowerCase()))return;ids.add(id);urls.add(norm(a.u));namen.add(a.n.toLowerCase());const x={id,...a,roh:true,lp:[],seit:heute};neu.push(x);dazu.push(x)};
+ const dazu=[],fehler=[];const rein=(id,a)=>{if(IGNOR.has(id)||ids.has(id)||urls.has(norm(a.u))||namen.has(a.n.toLowerCase()))return;ids.add(id);urls.add(norm(a.u));namen.add(a.n.toLowerCase());const x={id,...a,roh:true,lp:[],seit:heute};neu.push(x);dazu.push(x)};
  let kern=0;const tagZu={};
  try{const r=await hol('https://www.teacher.dev/daily');const l=tageLesen(r.text);if(!l.length)throw Error('keine Tage erkannt');kern++;
   for(const d of [...l].reverse())for(const u of d.links)tagZu[norm(u)]??=d;
@@ -41,11 +43,15 @@ async function links(){const alle=new Map();[...katalog,...neu].forEach(a=>alle.
  await Promise.all(Array.from({length:6},einer));
  if(kaputt>l.length*.4){console.log('Zu viele Fehler, vermutlich Netzproblem: Ergebnis verworfen');return l}
  schreib('pruefung.json',pruef);schreib('links.json',Object.fromEntries(Object.entries(pruef).filter(([,n])=>n>=2).map(([k])=>[k,1])));console.log(l.length,'Links geprüft,',kaputt,'gestört');return l}
-async function fotos(l){const o=l.filter(a=>!a.img&&!bilder[a.id]&&!pruef[a.id]).slice(0,+process.env.FOTOS||60);if(!o.length)return;const{chromium}=await import('playwright-core'),sharp=(await import('sharp')).default;const b=await chromium.launch({channel:'chrome'});
- for(const a of o){const c=await b.newContext({viewport:{width:1280,height:853},locale:'de-DE',userAgent:undefined});const p=await c.newPage();const fremd=new Set();p.on('request',r=>{try{const h=new URL(r.url()).hostname.replace(/^www\./,'');if(h&&h!=new URL(a.u).hostname.replace(/^www\./,''))fremd.add(h)}catch{}});
-  try{await p.goto(a.u,{waitUntil:'load',timeout:35000});await p.waitForTimeout(3500);let ziel=a.u;if(/teacher\.dev\/apps\//.test(a.u)){const v=await p.$$eval('a',x=>x.find(y=>/visit app|open app/i.test(y.textContent))?.href).catch(()=>null);if(v){ziel=v;await p.goto(v,{waitUntil:'load',timeout:35000});await p.waitForTimeout(3500)}}
-   const s=await p.screenshot({type:'png'});await sharp(s).resize(720).webp({quality:76}).toFile(`bilder/${a.id}.webp`);bilder[a.id]=`bilder/${a.id}.webp`;technik[a.id]={ziel,cookies:(await c.cookies()).length,fremd:[...fremd].sort(),stand:heute};console.log('Foto',a.id)}catch(e){console.log('kein Foto',a.id,e.message.split('\n')[0])}await c.close()}
- await b.close();schreib('bilder.json',bilder);schreib('technik.json',technik)}
+// Öffnet jede App einmal wie ein deutscher Browser: Foto, Sprache, Cookies und fremde Server festhalten
+async function fotos(l){const messen=a=>!/^(mf|pf|cf|bf|ef|if|wf)-/.test(a.id);const o=l.filter(a=>!pruef[a.id]&&(!a.img&&!bilder[a.id]||messen(a)&&!technik[a.id])).slice(0,+process.env.FOTOS||120);if(!o.length)return;const{chromium}=await import('playwright-core'),sharp=(await import('sharp')).default;const b=await chromium.launch({channel:'chrome'});let i=0;
+ const einer=async()=>{while(i<o.length){const a=o[i++];const c=await b.newContext({viewport:{width:1280,height:853},locale:'de-DE'});const p=await c.newPage();
+  try{let ziel=a.u;if(/teacher\.dev\/apps\//.test(ziel)){const h=await hol(ziel);ziel=anker(h.text,h.url).find(x=>/visit app|open app/i.test(x.t))?.u||ziel}
+   const eigen=new URL(ziel).hostname.replace(/^www\./,''),fremd=new Set();p.on('request',r=>{try{const h=new URL(r.url()).hostname.replace(/^www\./,'');if(h&&h!=eigen&&!h.endsWith('.'+eigen))fremd.add(h)}catch{}});
+   await p.goto(ziel,{waitUntil:'load',timeout:35000});await p.waitForTimeout(3500);
+   if(!a.img){const s=await p.screenshot({type:'png'});await sharp(s).resize(720).webp({quality:76}).toFile(`bilder/${a.id}.webp`);bilder[a.id]=`bilder/${a.id}.webp`}
+   technik[a.id]={ziel,sprache:await p.evaluate(()=>document.documentElement.lang),cookies:(await c.cookies()).map(x=>x.name+'@'+x.domain.replace(/^\./,'')+(x.expires>0?' '+Math.max(1,Math.round((x.expires-Date.now()/1000)/86400))+' T':' Sitzung')),fremd:[...fremd].sort(),stand:heute};console.log('geöffnet',a.id)}catch(e){console.log('nicht geöffnet',a.id,e.message.split('\n')[0])}await c.close()}};
+ await Promise.all([einer(),einer(),einer()]);await b.close();schreib('bilder.json',bilder);schreib('technik.json',technik)}
 if(process.argv[1]?.endsWith('pruefen.mjs')){
  const{dazu,fehler,kern}=await suchen();console.log(dazu.length,'neu:',dazu.map(a=>a.n).join(', ')||'–');fehler.forEach(f=>console.log('::warning::'+f));
  if(dazu.length)schreib('neu.json',neu);const l=await links();await fotos(l).catch(e=>console.log('::warning::Fotos: '+e.message));
